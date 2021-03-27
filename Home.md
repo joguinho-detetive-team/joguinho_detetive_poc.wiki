@@ -1,6 +1,6 @@
 # Joguinho_detetive_poc Wiki!
 
-### Ações dos jogadores (Game Steps)
+### Ações dos jogadores (Game Turn Manager)
 - [ ]  Inicial (usar habilidade, fazer o palpite ou adivinhar arquivo confidencial)
 - [ ]  Saber se acertou do arquivo confidencial, todos os jogadores ficam sabendo
 - [ ]  Ver quem tem as cartas do palpite
